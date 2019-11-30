@@ -1,0 +1,87 @@
+.banner{min-height: 100vh; width: 100vw; height: 100vh;   display: table;}
+.home-search-box{
+display: table-cell;
+vertical-align: middle;
+}
+  /*vertical-align:middle;*/
+/*  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}*/
+
+.text-black{color: #666;}
+.btn-link{color: #f0f0f0; padding: .5rem .5rem !important; font-weight: 400;}
+.btn-link:focus, .btn-link:hover {
+	color: #6de289;
+}
+
+ .search{
+	background-color: #204f97;
+	padding: 20px;
+	z-index: 3;
+	position: relative;
+	border-radius: 0px 0px 10px 10px !important;
+}
+ #myTab{
+	background-color: #00334c;
+	margin-top: 10px;
+	margin-bottom: 0px;
+	font-size: 16px;
+	color: #fff;
+	border-radius: 10px 10px 0px 0px;
+	border: none;
+	position: relative;
+	z-index: 5;
+	background: #204f97;
+	background: -moz-linear-gradient(top, #152556 0%, #305fa3 100%);
+	background: -webkit-gradient(linear, left top, left bottom, color-stop(0%, #152556), color-stop(100%, #305fa3));
+	background: -webkit-linear-gradient(top, #152556 0%, #305fa3 100%);
+	background: -o-linear-gradient(top, #152556 0%, #305fa3 100%);
+	background: -ms-linear-gradient(top, #152556 0%, #305fa3 100%);
+	background: linear-gradient(to bottom, #152556 0%, #305fa3 100%);
+	filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#152556', endColorstr='#305fa3', GradientType=0);
+}
+
+ #myTab li, #myTab a {border-radius: 10px 10px 0px 0px; margin-bottom: -2px;}
+#myTab a {color: #fff;}
+
+.border-enable {
+	border-right: 1px solid #002a40;
+	box-shadow: 1px 1px 1px 1px #005580;
+	box-shadow: 1px 0px 0px #005580;
+}
+.nav-item li a:hover, .nav-item > li > a:focus {
+	color: #fff;
+	background-color: #165273;
+}
+.form-group {
+	margin-bottom: 0;
+}
+.nav-tabs .nav-link.active {
+	color: #fff;
+	border-color: #fff;
+	font-weight: 400 !important;
+	/*background: #fff !important;*/
+}
+.nav-tabs .active {
+	background: #204f97 !important;
+	border: none;
+}
+.list-unstyled li {
+	display: inline-block;
+	padding: 10px;
+	color: #f00;
+}
+.list-unstyled, .float-right {
+	position: relative;
+	right: 0;
+	float: right !important;
+}
+.search-sec{
+	display: block;
+	margin: 0 auto;
+	position: absolute;
+	top: 50%;
+	left:50%;
+	transform: translate(-50%);
+}

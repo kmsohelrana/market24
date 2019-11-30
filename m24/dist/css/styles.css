@@ -1,0 +1,13 @@
+.banner{min-height: 100vh; width: 100vw; height: 100vh;   display: table;}
+.home-search-box{
+display: table-cell;
+vertical-align: middle;
+}
+  /*vertical-align:middle;*/
+/*  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}*/
+
+.text-black{color: #666;}
+.btn-link{color: #888; padding: .5rem .5rem !important; font-weight: 400;}

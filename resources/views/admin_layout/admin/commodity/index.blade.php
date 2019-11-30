@@ -1,0 +1,89 @@
+@extends('admin_layout.master')
+@section('title','Category')
+
+@section('content')
+    <!-- Content Wrapper. Contains page content -->
+    <div class="content-wrapper">
+        <section class="content-header">
+            <div class="container-fluid">
+                <div class="row mb-2">
+                    {{--<div class="col-sm-6">
+                        <h1>Fixed Layout</h1>
+                    </div>--}}
+                    <div class="col-sm-12">
+                        <ol class="breadcrumb float-sm-right">
+                            <li class="breadcrumb-item"><a href="{{ route('admin.home') }}">Home</a></li>
+                            {{--                            <li class="breadcrumb-item"><a href="#">Layout</a></li>--}}
+                            <li class="breadcrumb-item active">Category</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main content -->
+        <section class="content">
+
+            <!-- Default box -->
+            <div class="card">
+                <div class="card-header">
+                    <h3 class="card-title">Categories List</h3>
+
+                    <div class="card-tools">
+                        <a href="{{ route('category.create') }}" class="btn btn-primary btn-sm"><i class="fa fa-plus-circle"></i> Add New</a>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <div class="table-responsive">
+                        <table class="table table-bordered dataTable">
+                            <thead class="bg-gray-light">
+                            <tr>
+                                <th>Sl</th>
+                                <th>Name</th>
+                                <th>Details</th>
+                                <th>Status</th>
+                                <th class="text-center">Action</th>
+                            </tr>
+                            </thead>
+                            {{--@foreach($partners as $row)
+                                <tbody>
+                                <td>{{ $loop->iteration }}</td>
+                                <td>
+                                    <img width="120" src="{{ url('uploads/images/',$row->image_url) }}" alt="{{ $row->title }}">
+                                </td>
+                                <td>
+                                    @if($row->status == 'active')
+                                        <span class="badge badge-success">{{ title_case($row->status) }}</span>
+                                    @else($row->status == 'in active')
+                                        <span class="badge badge-warning">{{ title_case($row->status) }}</span>
+                                    @endif
+                                </td>
+                                <td class="text-center">
+
+                                    <form action="{{ route('partner.destroy',$row) }}" method="post">
+                                        @method('DELETE')
+                                        @csrf
+
+                                        @if($row->status == 'active')
+                                            <a href="{{ route('partner.in_active',$row) }}" class="btn btn-success btn-sm" title="in active"><i class="fas fa-thumbs-down"></i></a>
+                                        @else
+                                            <a href="{{ route('partner.active',$row) }}" class="btn btn-primary btn-sm" title="active"><i class="fas fa-thumbs-up"></i></a>
+                                        @endif
+
+                                        <a href="{{ route('partner.edit',$row) }}" class="btn btn-info btn-sm" title="Edit"><i class="fa fa-edit"></i></a>
+
+                                        <button type="submit" class="btn btn-danger btn-sm" title="Delete" onclick="return confirm('Are You Sure Permanently Remove This Record?')"><i class="fa fa-trash"></i></button>
+                                    </form>
+                                </td>
+                                </tbody>
+                            @endforeach--}}
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+    </div>
+    <!-- /.content-wrapper -->
+@endsection

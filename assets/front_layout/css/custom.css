@@ -1,0 +1,46 @@
+/*idea&design*/
+
+.idea-design-box a{
+    text-decoration: none;
+}
+.idea-design-box-child{
+    display: block;
+    position: relative;
+    overflow:hidden;
+}
+
+.idea-design-box-child:hover .idea-design-details {
+    opacity: 1;
+    visibility: visible;
+}
+.idea-design-box-child  img {
+    /*width: 350px;*/
+    transform: scaleY(1);
+    transition: all 0.7s ease 0s;
+}
+.idea-design-box-child:hover img{transform: scale(1.1);}
+
+.idea-design-details {
+    background: rgba(3, 169, 244, 0.6) none repeat scroll 0 0;
+    cursor: pointer;
+    height: 100%;
+    left: 0;
+    margin: 0 auto;
+    opacity: 0;
+    position: absolute;
+    right: 0;
+    top: 0;
+    transition: all 0.4s ease 0s;
+    visibility: hidden;
+    width: 100%;
+}
+.idea-design-title{
+    padding-top: 30%;
+}
+.idea-design-title h5 {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0;
+    text-transform: uppercase;
+}
